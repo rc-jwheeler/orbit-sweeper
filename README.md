@@ -12,8 +12,9 @@ A relaxing, one-thumb space-junk cleaner. Fly a little neon ship through the jun
 - **Satellite trains:** a soft chime and a glowing pink dotted line warn you a couple of seconds before a train of little satellites crosses. Slide out of the line.
 - **Space life:** the glowing jellyfish-like drifters are friendly and **can't be hurt** — your shots pass right through them. Hover near one with your beam on and it leaves you a gift. The wobbly green munchers eat loose scrap — shoot them to get it back.
 - **Shields** soak up bumps and recharge on their own. If they run out you don't lose: your carried scrap scatters and you can scoop it back up while the shields reboot.
-- Each **sector lasts 3 minutes**. From Sector 3 on, a huge **derelict hulk** drifts in near the end — break it for a big scrap haul.
-- The view is zoomed out so you can see more of the junkyard.
+- Each **sector lasts 3 minutes** and has its own **visual theme** (nebula, icy belt, solar flare, graveyard, and more). From Sector 3 on, one of three **boss hulks** drifts in near the end — break it for a big scrap haul.
+- Mid-run **magnet pulses**, **rapid-fire surges**, and **golden debris comets** show up on their own — no extra buttons. Sweeping scrap clusters fills an **overdrive** meter for a short super-beam.
+- The hangar has a **zoom** setting (Close / Standard / Wide) and an optional **hold-to-beam** control flip.
 
 ## Hangar
 
@@ -21,6 +22,8 @@ Spend banked scrap on shields, recharge, fire rate, laser power, tractor beam, t
 
 - **Weapon pattern** — 10 patterns to unlock in order: Single, Twin, Trident, Wide fan, Side cannons, Fore & aft, Wave, Spiral sweep, Homing darts, Ring burst. Pick any unlocked pattern from the chips under the upgrades.
 - **Orbital drone** — a little drone circles your ship with its own tractor beam. Level 2 gives it a shield that blocks a hit every 9 seconds; level 3 adds a second drone.
+- **Missions** — a few bite-sized goals rotate in the hangar; finish them for bonus scrap.
+- **Lifetime stats** and a **copy/paste save backup** live at the bottom of the hangar.
 - **Mode** — Normal, or **Zen** (no trains, no munchers, no damage; ×0.7 scrap).
 
 ## Jump to a new orbit (prestige)
